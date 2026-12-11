@@ -27,7 +27,6 @@ export default function Gallery({ photos, videos, onNext, onBack }) {
 
   return (
     <div className="scene gallery-scene in-flip">
-      <div className="small">FLOWER MEMORIES</div>
       <div className="camera-shell">
         <div className="camera-top">
           <span className="camera-brand">♡ MEMORIES</span>
